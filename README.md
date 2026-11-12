@@ -13,8 +13,6 @@ visualization.
 ├── 01_transformation.ipynb
 ├── data/
 │   ├── raw/
-│   │   ├── offcampus.xlsx
-│   │   ├── oncampus.xlsx
 │   │   └── 01_transformation.ipynb
 │   └── processed/
 │       └── attendance_active_only.csv
